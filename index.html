@@ -39,7 +39,7 @@
     </a>
 
     <nav class="main-nav" aria-label="Основная навигация">
-      <a href="#quickstart">Быстрый старт</a>
+      <a href="#quickstart">Сервисы</a>
       <a href="#lms">СДО</a>
       <a href="#campus">Корпуса</a>
       <a href="#faq">Вопросы</a>
@@ -57,7 +57,7 @@
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация" hidden>
-    <a href="#quickstart">Быстрый старт</a>
+    <a href="#quickstart">Сервисы</a>
     <a href="#lms">СДО</a>
     <a href="#campus">Корпуса</a>
     <a href="#faq">Вопросы</a>
@@ -68,32 +68,38 @@
 
 <main id="content" tabindex="-1">
 <section class="hero" aria-labelledby="page-title">
-  <div class="container hero-inner">
-    <div class="hero-content">
+  <div class="container">
+    <div class="hero-heading">
       <h1 class="hero-title" id="page-title">Навигатор по <span>Политеху</span></h1>
-      <p class="hero-desc">Расписание, учебные порталы и карта кампуса для студентов всех курсов СПбПУ.</p>
-      <div class="hero-ctas">
-        <a href="#lms" class="btn btn-primary btn-lg">Найти СДО института</a>
-        <a href="#campus" class="btn btn-outline btn-lg">Карта кампуса</a>
-      </div>
+      <p class="hero-desc">Расписание, учебные сервисы и корпуса СПбПУ.</p>
     </div>
-    <div class="hero-services" aria-labelledby="service-title">
-      <h2 id="service-title">Популярные сервисы</h2>
-      <a class="hero-service" href="https://ruz.spbstu.ru" target="_blank" rel="noopener">
+
+    <nav class="hero-services" aria-label="Основные действия">
+      <a class="hero-service hero-service-primary" href="https://ruz.spbstu.ru" target="_blank" rel="noopener">
         <span class="hero-service-icon" aria-hidden="true">📅</span>
-        <span><strong>Расписание</strong><small>Пары и экзамены по номеру группы</small></span>
-        <span aria-hidden="true">↗</span>
+        <span><strong>Расписание</strong><small>Пары и экзамены</small></span>
+        <span class="hero-service-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="hero-service" href="#lms">
+        <span class="hero-service-icon" aria-hidden="true">💻</span>
+        <span><strong>СДО института</strong><small>Задания и материалы</small></span>
+        <span class="hero-service-arrow" aria-hidden="true">↓</span>
+      </a>
+      <a class="hero-service" href="#campus">
+        <span class="hero-service-icon" aria-hidden="true">📍</span>
+        <span><strong>Карта кампуса</strong><small>Корпуса и маршрут</small></span>
+        <span class="hero-service-arrow" aria-hidden="true">↓</span>
       </a>
       <a class="hero-service" href="https://my.spbstu.ru" target="_blank" rel="noopener">
         <span class="hero-service-icon" aria-hidden="true">👤</span>
-        <span><strong>Личный кабинет</strong><small>Учебный план и зачётная книжка</small></span>
-        <span aria-hidden="true">↗</span>
+        <span><strong>Личный кабинет</strong><small>Учебный план и оценки</small></span>
+        <span class="hero-service-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="hero-service" href="https://openedu.ru/" target="_blank" rel="noopener">
-        <span class="hero-service-icon" aria-hidden="true">🎓</span>
-        <span><strong>Открытое образование</strong><small>Каталог онлайн-курсов OpenEdu</small></span>
-        <span aria-hidden="true">↗</span>
-      </a>
+    </nav>
+
+    <div class="hero-more">
+      <a href="https://openedu.ru/" target="_blank" rel="noopener">Открытое образование (OpenEdu) <span aria-hidden="true">↗</span></a>
+      <a href="#first-days">Первые дни в Политехе <span aria-hidden="true">↓</span></a>
     </div>
   </div>
 </section>
@@ -102,38 +108,10 @@
 <section class="section" id="quickstart" tabindex="-1">
   <div class="container">
     <div class="section-header">
-      <h2>Быстрый старт</h2>
-      <p>Учебные сервисы, студенческие вопросы и памятка на первые дни</p>
+      <h2>Учебные и студенческие сервисы</h2>
     </div>
 
     <div class="quick-grid">
-      <a href="https://my.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
-        <div class="quick-icon" aria-hidden="true">🏛️</div>
-        <div class="quick-body">
-          <h3>Личный кабинет (my.spbstu.ru)</h3>
-          <p>Расписание, зачётная книжка, стипендия, учебный план — всё в одном месте</p>
-        </div>
-        <span class="quick-arrow" aria-hidden="true">→</span>
-      </a>
-
-      <a href="https://ruz.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
-        <div class="quick-icon" aria-hidden="true">📅</div>
-        <div class="quick-body">
-          <h3>Расписание (RUZ)</h3>
-          <p>Найди расписание своей группы по номеру. Введи номер группы в строку поиска</p>
-        </div>
-        <span class="quick-arrow" aria-hidden="true">→</span>
-      </a>
-
-      <a href="https://lms.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
-        <div class="quick-icon" aria-hidden="true">💻</div>
-        <div class="quick-body">
-          <h3>Центральный СДО (lms.spbstu.ru)</h3>
-          <p>Общий Moodle-портал. Некоторые курсы доступны здесь, другие — на портале своего института</p>
-        </div>
-        <span class="quick-arrow" aria-hidden="true">→</span>
-      </a>
-
       <a href="https://elib.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
         <div class="quick-icon" aria-hidden="true">📚</div>
         <div class="quick-body">
@@ -189,10 +167,9 @@
       </a>
     </div>
 
-    <!-- Шаги первого дня -->
-    <div class="steps-block">
-      <h3 class="steps-title">Что сделать в первые дни?</h3>
-      <div class="steps-list">
+    <details class="faq-item first-days">
+      <summary class="faq-q">Что сделать в первые дни?</summary>
+      <div class="steps-list" id="first-days" tabindex="-1">
         <div class="step">
           <div class="step-num">1</div>
           <div class="step-text">
@@ -222,7 +199,7 @@
           </div>
         </div>
       </div>
-    </div>
+    </details>
   </div>
 </section>
 
@@ -231,7 +208,7 @@
   <div class="container">
     <div class="section-header">
       <h2>СДО по институтам</h2>
-      <p>Найди портал своего института. Для входа используй единую учётную запись СПбПУ.</p>
+      <p>Найди портал своего института или открой <a href="https://lms.spbstu.ru/" target="_blank" rel="noopener">центральную СДО СПбПУ ↗</a>. Для входа используй единую учётную запись СПбПУ.</p>
     </div>
 
     <div class="lms-search-wrap" hidden>
@@ -470,108 +447,108 @@
   <div class="container">
     <div class="section-header">
       <h2>Кампус и корпуса</h2>
-      <p>Главный кампус находится у метро «Политехническая», по адресу Политехническая улица, 29.</p>
-    </div>
-
-    <!-- Схема кампуса -->
-    <div class="campus-scheme-wrap">
-      <img
-        src="campus-map.jpg"
-        alt="Генеральный план кампуса СПбПУ — схема расположения корпусов"
-        class="campus-scheme-img"
-        loading="lazy"
-      />
-      <div class="campus-scheme-caption">
-        <a href="campus-map.jpg" target="_blank" rel="noopener">Увеличить схему ↗</a>
-        <a href="https://www.spbstu.ru/campus-map/" target="_blank" rel="noopener">Карта на сайте СПбПУ ↗</a>
-      </div>
+      <p>Открой схему и найди корпус, указанный в расписании.</p>
     </div>
 
     <div class="campus-layout">
-      <div class="campus-map-block">
-        <div class="map-embed-wrap">
-          <iframe
-            title="Интерактивная карта кампуса СПбПУ"
-            src="https://yandex.ru/map-widget/v1/?ll=30.372500%2C60.008500&amp;z=16&amp;l=map&amp;lang=ru_RU"
+      <figure class="campus-scheme-wrap">
+        <a class="campus-scheme-link" href="campus-map.jpg" target="_blank" rel="noopener">
+          <img
+            src="campus-map.jpg"
+            width="1200"
+            height="576"
+            alt="Увеличить схему корпусов СПбПУ (новая вкладка)"
+            class="campus-scheme-img"
             loading="lazy"
-          ></iframe>
-        </div>
+          />
+          <span aria-hidden="true">Увеличить схему ↗</span>
+        </a>
+      </figure>
+
+      <div class="campus-directions">
+        <h3>Как добраться</h3>
+        <p><strong>Политехническая улица, 29</strong><br>Метро «Политехническая», линия 1</p>
         <div class="map-links">
-          <a href="https://yandex.ru/maps/?ll=30.372931%2C60.007374&z=17&pt=30.372931%2C60.007374,pm2rdm&text=%D0%A1%D0%9F%D0%B1%D0%9F%D0%A3%2C+%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F+29" target="_blank" rel="noopener" class="map-btn">Открыть в Яндекс.Картах →</a>
-          <a href="https://maps.google.com/?q=СПбПУ+Санкт-Петербург+Политехническая+29" target="_blank" rel="noopener" class="map-btn">Открыть в Google Maps →</a>
+          <a href="https://yandex.ru/maps/?ll=30.372931%2C60.007374&amp;z=17&amp;pt=30.372931%2C60.007374,pm2rdm&amp;text=%D0%A1%D0%9F%D0%B1%D0%9F%D0%A3%2C+%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F+29" target="_blank" rel="noopener" class="map-btn">Открыть в Яндекс.Картах ↗</a>
+          <a href="https://maps.google.com/?q=СПбПУ+Санкт-Петербург+Политехническая+29" target="_blank" rel="noopener" class="map-btn">Открыть в Google Maps ↗</a>
+          <a href="https://www.spbstu.ru/campus-map/" target="_blank" rel="noopener" class="map-btn">Карта на сайте СПбПУ ↗</a>
         </div>
       </div>
+    </div>
 
-      <div class="buildings-list">
-        <h3>Основные корпуса</h3>
-        <div class="building-item">
-          <div class="building-code">Гл.</div>
-          <div>
-            <strong>Главное здание (ГЗ)</strong>
-            <p>Деканаты, администрация, конференц-залы. Политехническая, 29</p>
+    <div class="campus-reference">
+      <details class="faq-item campus-details">
+        <summary class="faq-q">Основные корпуса</summary>
+        <div class="faq-a buildings-grid">
+          <div class="building-item">
+            <div class="building-code">Гл.</div>
+            <div>
+              <strong>Главное здание (ГЗ)</strong>
+              <p>Деканаты, администрация, конференц-залы. Политехническая, 29</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">1УЛ</div>
+            <div>
+              <strong>1-й учебно-лабораторный корпус</strong>
+              <p>Физико-механический институт, лаборатории</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">2УЛ</div>
+            <div>
+              <strong>2-й учебно-лабораторный корпус</strong>
+              <p>Электронные и телекоммуникационные лаборатории</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">3УЛ</div>
+            <div>
+              <strong>3-й учебно-лабораторный корпус</strong>
+              <p>Компьютерные классы, ИКНиК, математические аудитории</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">Гидро</div>
+            <div>
+              <strong>Гидротехнический корпус</strong>
+              <p>Инженерно-строительный институт, гидравлические лаборатории</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">Мех.</div>
+            <div>
+              <strong>Механический корпус</strong>
+              <p>ИММиТ, станочные и механические лаборатории</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">Библ.</div>
+            <div>
+              <strong>Научная библиотека</strong>
+              <p>Читальные залы, абонемент, медиатека. Вход по студ. билету</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">СЦ</div>
+            <div>
+              <strong>Студенческий центр</strong>
+              <p>Студсовет, профком, клубы, столовая, медпункт</p>
+            </div>
+          </div>
+          <div class="building-item">
+            <div class="building-code">Спорт</div>
+            <div>
+              <strong>Спортивные объекты</strong>
+              <p>Крытый бассейн, спортзалы, стадион, хоккейная коробка</p>
+            </div>
           </div>
         </div>
-        <div class="building-item">
-          <div class="building-code">1УЛ</div>
-          <div>
-            <strong>1-й учебно-лабораторный корпус</strong>
-            <p>Физико-механический институт, лаборатории</p>
-          </div>
-        </div>
-        <div class="building-item">
-          <div class="building-code">2УЛ</div>
-          <div>
-            <strong>2-й учебно-лабораторный корпус</strong>
-            <p>Электронные и телекоммуникационные лаборатории</p>
-          </div>
-        </div>
-        <div class="building-item">
-          <div class="building-code">3УЛ</div>
-          <div>
-            <strong>3-й учебно-лабораторный корпус</strong>
-            <p>Компьютерные классы, ИКНиК, математические аудитории</p>
-          </div>
-        </div>
-        <div class="building-item">
-          <div class="building-code">Гидро</div>
-          <div>
-            <strong>Гидротехнический корпус</strong>
-            <p>Инженерно-строительный институт, гидравлические лаборатории</p>
-          </div>
-        </div>
-        <div class="building-item">
-          <div class="building-code">Мех.</div>
-          <div>
-            <strong>Механический корпус</strong>
-            <p>ИММиТ, станочные и механические лаборатории</p>
-          </div>
-        </div>
-        <div class="building-item">
-          <div class="building-code">Библ.</div>
-          <div>
-            <strong>Научная библиотека</strong>
-            <p>Читальные залы, абонемент, медиатека. Вход по студ. билету</p>
-          </div>
-        </div>
-        <div class="building-item">
-          <div class="building-code">СЦ</div>
-          <div>
-            <strong>Студенческий центр</strong>
-            <p>Студсовет, профком, клубы, столовая, медпункт</p>
-          </div>
-        </div>
-        <div class="building-item">
-          <div class="building-code">Спорт</div>
-          <div>
-            <strong>Спортивные объекты</strong>
-            <p>Крытый бассейн, спортзалы, стадион, хоккейная коробка</p>
-          </div>
-        </div>
+      </details>
 
-        <div class="transport-block">
-          <h4>Как добраться</h4>
-          <div class="transport-item">🚇 <strong>Метро</strong> — ст. «Политехническая» (<span style="color:#e03030;font-weight:700">красная ветка, линия 1</span>), 5 мин пешком</div>
-
+      <details class="faq-item campus-details">
+        <summary class="faq-q">Наземный транспорт</summary>
+        <div class="faq-a transport-grid">
           <div class="transport-item transport-item--group">
             🚌 <strong>Автобусы</strong>
             <ul class="transport-routes">
@@ -606,7 +583,7 @@
 
           <a href="https://yandex.ru/maps/2/saint-petersburg/transport/?ll=30.372500%2C60.008500&z=15" target="_blank" rel="noopener" class="transport-schedule-link">📍 Расписание транспорта на Яндекс.Картах →</a>
         </div>
-      </div>
+      </details>
     </div>
   </div>
 </section>
@@ -616,7 +593,6 @@
   <div class="container">
     <div class="section-header">
       <h2>Частые вопросы</h2>
-      <p>Ответы на то, о чём чаще всего спрашивают первокурсники</p>
     </div>
 
     <div class="faq-list">
@@ -806,7 +782,7 @@
     <div class="footer-links">
       <div class="footer-col">
         <h4>Навигация</h4>
-        <a href="#quickstart">Быстрый старт</a>
+        <a href="#quickstart">Сервисы</a>
         <a href="#lms">СДО</a>
         <a href="#campus">Корпуса и карта</a>
         <a href="#faq">Частые вопросы</a>
