@@ -316,8 +316,6 @@ ul { list-style: none; }
   text-decoration: none !important;
 }
 .hero-service:hover { background: #ddf0e2; }
-.hero-service-primary { background: #a7efba; color: #102d22; }
-.hero-service-primary:hover { background: #cbf8d7; }
 .first-days-link {
   display: inline-flex;
   align-items: center;
@@ -328,12 +326,12 @@ ul { list-style: none; }
   text-underline-offset: .2em;
 }
 .first-days-link:hover { color: #fff; }
-[data-theme="dark"] .hero-service:not(.hero-service-primary) {
+[data-theme="dark"] .hero-service {
   border-color: #427357;
   background: #203629;
   color: #d9f9e1;
 }
-[data-theme="dark"] .hero-service:not(.hero-service-primary):hover { background: #294737; }
+[data-theme="dark"] .hero-service:hover { background: #294737; }
 .site-header :focus-visible,
 .first-days-link:focus-visible,
 .site-footer :focus-visible { outline-color: #a7efba; }
@@ -779,7 +777,6 @@ ul { list-style: none; }
 
 @media (max-width: 768px) {
   .hero-services, .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hero-service-primary { grid-column: 1 / -1; }
   .campus-layout { grid-template-columns: minmax(0, 1fr); }
   .footer-links { grid-template-columns: 1fr; }
   .institutes-grid { grid-template-columns: 1fr; }
