@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политех Навигатор — сервисы для студентов СПбПУ</title>
+  <meta name="description" content="Студенческий навигатор СПбПУ: расписание, личный кабинет, СДО институтов, OpenEdu, карта кампуса и памятка первокурсника." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%231e7a3c'/><text x='5' y='24' font-size='22' fill='white' font-family='serif'>π</text></svg>" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1e7a3c" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Политех Навигатор" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='24' fill='%231e7a3c'/><text x='28' y='148' font-size='140' fill='white' font-family='serif'>π</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Sans+Narrow:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top" tabindex="-1">
+<a class="skip-link" href="#content">Перейти к содержимому</a>
+
+<!-- ========== HEADER ========== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="Политех Навигатор, к началу страницы">
+      <div class="logo-icon">
+        <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+          <rect width="40" height="40" rx="4" fill="#1e7a3c"/>
+          <text x="7" y="30" font-size="26" fill="white" font-family="serif" font-weight="bold">π</text>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-name">Политех Навигатор</span>
+        <span class="logo-sub">Студенческий проект СПбПУ</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#quickstart">Быстрый старт</a>
+      <a href="#lms">СДО</a>
+      <a href="#campus">Корпуса</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="https://my.spbstu.ru" class="btn btn-primary" target="_blank" rel="noopener">Личный кабинет</a>
+      <button type="button" class="theme-toggle" hidden data-theme-toggle aria-label="Переключить тему">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button type="button" class="burger" id="burger" aria-label="Меню" aria-controls="mobileNav" aria-expanded="false" hidden>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация" hidden>
+    <a href="#quickstart">Быстрый старт</a>
+    <a href="#lms">СДО</a>
+    <a href="#campus">Корпуса</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#contacts">Контакты</a>
+    <a href="https://my.spbstu.ru" class="btn btn-primary" target="_blank" rel="noopener">Личный кабинет</a>
+  </nav>
+</header>
+
+<main id="content" tabindex="-1">
+<section class="hero" aria-labelledby="page-title">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <h1 class="hero-title" id="page-title">Навигатор по <span>Политеху</span></h1>
+      <p class="hero-desc">Расписание, учебные порталы и карта кампуса для студентов всех курсов СПбПУ.</p>
+      <div class="hero-ctas">
+        <a href="#lms" class="btn btn-primary btn-lg">Найти СДО института</a>
+        <a href="#campus" class="btn btn-outline btn-lg">Карта кампуса</a>
+      </div>
+    </div>
+    <div class="hero-services" aria-labelledby="service-title">
+      <h2 id="service-title">Популярные сервисы</h2>
+      <a class="hero-service" href="https://ruz.spbstu.ru" target="_blank" rel="noopener">
+        <span class="hero-service-icon" aria-hidden="true">📅</span>
+        <span><strong>Расписание</strong><small>Пары и экзамены по номеру группы</small></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <a class="hero-service" href="https://my.spbstu.ru" target="_blank" rel="noopener">
+        <span class="hero-service-icon" aria-hidden="true">👤</span>
+        <span><strong>Личный кабинет</strong><small>Учебный план и зачётная книжка</small></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <a class="hero-service" href="https://openedu.ru/" target="_blank" rel="noopener">
+        <span class="hero-service-icon" aria-hidden="true">🎓</span>
+        <span><strong>Открытое образование</strong><small>Каталог онлайн-курсов OpenEdu</small></span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== QUICKSTART ========== -->
+<section class="section" id="quickstart" tabindex="-1">
+  <div class="container">
+    <div class="section-header">
+      <h2>Быстрый старт</h2>
+      <p>Учебные сервисы, студенческие вопросы и памятка на первые дни</p>
+    </div>
+
+    <div class="quick-grid">
+      <a href="https://my.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">🏛️</div>
+        <div class="quick-body">
+          <h3>Личный кабинет (my.spbstu.ru)</h3>
+          <p>Расписание, зачётная книжка, стипендия, учебный план — всё в одном месте</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="https://ruz.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">📅</div>
+        <div class="quick-body">
+          <h3>Расписание (RUZ)</h3>
+          <p>Найди расписание своей группы по номеру. Введи номер группы в строку поиска</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="https://lms.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">💻</div>
+        <div class="quick-body">
+          <h3>Центральный СДО (lms.spbstu.ru)</h3>
+          <p>Общий Moodle-портал. Некоторые курсы доступны здесь, другие — на портале своего института</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="https://elib.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">📚</div>
+        <div class="quick-body">
+          <h3>Электронная библиотека</h3>
+          <p>Учебники, методички и научные статьи. Доступна по логину СПбПУ</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="https://openedu.ru/university/spbstu/" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">🎓</div>
+        <div class="quick-body">
+          <h3>Курсы Политеха на OpenEdu</h3>
+          <p>Каталог онлайн-курсов СПбПУ и условия записи на каждый курс</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">↗</span>
+      </a>
+
+      <a href="https://mooc.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">🎓</div>
+        <div class="quick-body">
+          <h3>Онлайн-курсы СПбПУ (MOOC)</h3>
+          <p>Внутренний портал онлайн-курсов Политеха</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="https://opd.spbstu.ru" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">🛠️</div>
+        <div class="quick-body">
+          <h3>Проектная деятельность (OPD)</h3>
+          <p>Материалы курса «Основы проектной деятельности»</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="https://www.spbstu.ru/students/social-security/hostel/" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">🏠</div>
+        <div class="quick-body">
+          <h3>Общежития</h3>
+          <p>Адреса, условия проживания, документы для заселения и контакты студгородка</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="https://www.spbstu.ru/students/social-security/" target="_blank" rel="noopener" class="quick-card">
+        <div class="quick-icon" aria-hidden="true">💰</div>
+        <div class="quick-body">
+          <h3>Стипендии и соцподдержка</h3>
+          <p>Размеры стипендий, порядок назначения, льготы и материальная помощь</p>
+        </div>
+        <span class="quick-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <!-- Шаги первого дня -->
+    <div class="steps-block">
+      <h3 class="steps-title">Что сделать в первые дни?</h3>
+      <div class="steps-list">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            <strong>Получи логин и пароль СПбПУ</strong>
+            <p>Посмотри <a href="https://open.spbstu.ru/eios/access/" target="_blank" rel="noopener">инструкцию СПбПУ по получению доступа</a>.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            <strong>Войди в личный кабинет</strong>
+            <p>Перейди на <a href="https://my.spbstu.ru" target="_blank" rel="noopener">my.spbstu.ru</a>, проверь расписание и учебный план своего направления</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            <strong>Зайди в СДО своего института</strong>
+            <p>Найди свой институт в <a href="#lms">разделе СДО</a> и открой его портал.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-text">
+            <strong>Найди корпус на карте</strong>
+            <p>Сверь название корпуса в расписании со <a href="#campus">схемой кампуса</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== LMS ========== -->
+<section class="section section-alt" id="lms" tabindex="-1">
+  <div class="container">
+    <div class="section-header">
+      <h2>СДО по институтам</h2>
+      <p>Найди портал своего института. Для входа используй единую учётную запись СПбПУ.</p>
+    </div>
+
+    <div class="lms-search-wrap" hidden>
+      <label for="lmsSearch">Поиск по названию или сокращению</label>
+      <div class="lms-search-controls">
+        <input type="search" id="lmsSearch" class="lms-search" placeholder="Например, ИСИ или энергетика" />
+        <button type="button" id="lmsSearchClear" class="btn btn-outline" disabled>Сбросить</button>
+      </div>
+      <p id="lmsStatus" role="status"></p>
+    </div>
+
+    <div class="institutes-grid" id="institutesGrid">
+
+      <div class="institute-card" data-name="Гуманитарный институт ГИ">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#1e7a3c">ГИ</div>
+          <div>
+            <h3>Гуманитарный институт</h3>
+            <span class="inst-tag">ГИ</span>
+          </div>
+        </div>
+        <p>Направления: лингвистика, история, философия, культурология, реклама и PR, международные отношения</p>
+        <div class="inst-links">
+          <a href="https://dl-hum.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://www.spbstu.ru/structure/gumanitarnyy_institut/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Инженерно-строительный институт ИСИ">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#b85c00">ИСИ</div>
+          <div>
+            <h3>Инженерно-строительный институт</h3>
+            <span class="inst-tag">ИСИ</span>
+          </div>
+        </div>
+        <p>Направления: строительство, архитектура, гидротехника, теплогазоснабжение, геодезия</p>
+        <div class="inst-links">
+          <a href="https://dl-ice.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://ice.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт биомедицинских систем и биотехнологий ИБСиБТ">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#1a5fa8">ИБМ</div>
+          <div>
+            <h3>Институт биомедицинских систем и биотехнологий</h3>
+            <span class="inst-tag">ИБМСиБТ</span>
+          </div>
+        </div>
+        <p>Направления: биотехнологии, медицинская физика, биомедицинская инженерия, биоинформатика</p>
+        <div class="inst-links">
+          <a href="https://dl-ibmst.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://ibmst.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт компьютерных наук и кибербезопасности ИКНК ИКНиК">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#5b2d8e">ИКНК</div>
+          <div>
+            <h3>Институт компьютерных наук и кибербезопасности</h3>
+            <span class="inst-tag">ИКНиК</span>
+          </div>
+        </div>
+        <p>Направления: информатика и ВТ, программная инженерия, кибербезопасность, ИИ, прикладная математика</p>
+        <div class="inst-links">
+          <a href="https://dl.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://iccs.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт машиностроения материалов и транспорта ИММиТ ИММТ">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#7a3a00">ИММиТ</div>
+          <div>
+            <h3>Институт машиностроения, материалов и транспорта</h3>
+            <span class="inst-tag">ИММиТ</span>
+          </div>
+        </div>
+        <p>Направления: машиностроение, материаловедение, автомобильный и железнодорожный транспорт, технология металлов</p>
+        <div class="inst-links">
+          <a href="https://immet-dist.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://immit.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт физики и математики ИФМ физмат">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#0a6b6b">ИФМ</div>
+          <div>
+            <h3>Институт физики и математики</h3>
+            <span class="inst-tag">ИФМ</span>
+          </div>
+        </div>
+        <p>Направления: фундаментальная физика, прикладная математика, теоретическая механика, астрофизика</p>
+        <div class="inst-links">
+          <a href="https://dl-phmath.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://phmath.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт физической культуры спорта и туризма ИФКСиТ спорт">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#1e7a3c">ИФКСиТ</div>
+          <div>
+            <h3>Институт физической культуры, спорта и туризма</h3>
+            <span class="inst-tag">ИФКСиТ</span>
+          </div>
+        </div>
+        <p>Направления: физическая культура, туризм, адаптивная физкультура, спортивный менеджмент</p>
+        <div class="inst-links">
+          <a href="https://dl-ifkst.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://ifkst.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт электроники и телекоммуникаций ИЭТ телеком радио">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#c0392b">ИЭТ</div>
+          <div>
+            <h3>Институт электроники и телекоммуникаций</h3>
+            <span class="inst-tag">ИЭТ</span>
+          </div>
+        </div>
+        <p>Направления: электроника, радиотехника, телекоммуникации, фотоника, микроэлектроника</p>
+        <div class="inst-links">
+          <a href="https://dl-et.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://et.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт энергетики ИЭ теплотехника энергетика">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#e67e00">ИЭ</div>
+          <div>
+            <h3>Институт энергетики</h3>
+            <span class="inst-tag">ИЭ</span>
+          </div>
+        </div>
+        <p>Направления: теплоэнергетика, атомная энергетика, электроэнергетика, возобновляемые источники, теплотехника</p>
+        <div class="inst-links">
+          <a href="https://dl-iets.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://ie.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Физико-механический институт ФизМех ФМИ">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#2c6e98">ФизМех</div>
+          <div>
+            <h3>Физико-механический институт</h3>
+            <span class="inst-tag">ФизМех / ФМИ</span>
+          </div>
+        </div>
+        <p>Направления: техническая физика, ядерная и термоядерная энергетика, лазерные технологии, прикладная механика</p>
+        <div class="inst-links">
+          <a href="https://dl-physmech.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://physmech.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Институт промышленного менеджмента экономики и торговли ИПМЭиТ экономика менеджмент торговля">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#1a6b55">ИПМЭиТ</div>
+          <div>
+            <h3>Институт промышленного менеджмента, экономики и торговли</h3>
+            <span class="inst-tag">ИПМЭиТ</span>
+          </div>
+        </div>
+        <p>Направления: менеджмент, экономика, торговое дело, управление качеством, логистика, маркетинг</p>
+        <div class="inst-links">
+          <a href="https://dl-imet.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://imet.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт института</a>
+        </div>
+      </div>
+
+      <div class="institute-card" data-name="Передовая инженерная школа Цифровой инжиниринг ПИШ">
+        <div class="inst-header">
+          <div class="inst-abbr" style="background:#1a3a6b">ПИШ</div>
+          <div>
+            <h3>Передовая инженерная школа «Цифровой инжиниринг»</h3>
+            <span class="inst-tag">ПИШ</span>
+          </div>
+        </div>
+        <p>Передовые программы: цифровое производство, промышленный ИИ, цифровые двойники, САПР</p>
+        <div class="inst-links">
+          <a href="https://dl-iamt.spbstu.ru/" target="_blank" rel="noopener" class="inst-lms-btn">СДО Moodle →</a>
+          <a href="https://pish.spbstu.ru/" target="_blank" rel="noopener" class="inst-site-link">Сайт школы</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Дополнительные порталы -->
+    <div class="extra-portals">
+      <h3>Другие учебные порталы</h3>
+      <p class="source-link"><a href="https://open.spbstu.ru/sistema-el/" target="_blank" rel="noopener">Справочник порталов СДО СПбПУ ↗</a></p>
+      <div class="extra-grid">
+        <a href="https://imopm.spbstu.ru/" target="_blank" rel="noopener" class="extra-card">
+          <span class="extra-name">Высшая школа МОП</span>
+          <span class="extra-desc">Международные образовательные программы</span>
+        </a>
+        <a href="https://dl-ido.spbstu.ru/" target="_blank" rel="noopener" class="extra-card">
+          <span class="extra-name">Институт доп. образования</span>
+          <span class="extra-desc">Дополнительные профессиональные программы</span>
+        </a>
+        <a href="https://dl-ispo.spbstu.ru/" target="_blank" rel="noopener" class="extra-card">
+          <span class="extra-name">Ин-т среднего проф. образования</span>
+          <span class="extra-desc">Программы СПО Политехнического колледжа</span>
+        </a>
+        <a href="https://vuc.spbstu.ru/" target="_blank" rel="noopener" class="extra-card">
+          <span class="extra-name">Военный учебный центр</span>
+          <span class="extra-desc">Сайт подразделения СПбПУ</span>
+        </a>
+        <a href="https://www.spbstu.ru/abit/master/" target="_blank" rel="noopener" class="extra-card">
+          <span class="extra-name">Магистратура СПбПУ</span>
+          <span class="extra-desc">Программы, поступление, экзамены — готовься заранее</span>
+        </a>
+        <a href="https://www.spbstu.ru/abit/postgraduate/" target="_blank" rel="noopener" class="extra-card">
+          <span class="extra-name">Аспирантура СПбПУ</span>
+          <span class="extra-desc">Поступление, направления, условия</span>
+        </a>
+        <a href="https://sfa.spbstu.ru/" target="_blank" rel="noopener" class="extra-card">
+          <span class="extra-name">Портал ГИА</span>
+          <span class="extra-desc">Государственная итоговая аттестация</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CAMPUS ========== -->
+<section class="section" id="campus" tabindex="-1">
+  <div class="container">
+    <div class="section-header">
+      <h2>Кампус и корпуса</h2>
+      <p>Главный кампус находится у метро «Политехническая», по адресу Политехническая улица, 29.</p>
+    </div>
+
+    <!-- Схема кампуса -->
+    <div class="campus-scheme-wrap">
+      <img
+        src="campus-map.jpg"
+        alt="Генеральный план кампуса СПбПУ — схема расположения корпусов"
+        class="campus-scheme-img"
+        loading="lazy"
+      />
+      <div class="campus-scheme-caption">
+        <a href="campus-map.jpg" target="_blank" rel="noopener">Увеличить схему ↗</a>
+        <a href="https://www.spbstu.ru/campus-map/" target="_blank" rel="noopener">Карта на сайте СПбПУ ↗</a>
+      </div>
+    </div>
+
+    <div class="campus-layout">
+      <div class="campus-map-block">
+        <div class="map-embed-wrap">
+          <iframe
+            title="Интерактивная карта кампуса СПбПУ"
+            src="https://yandex.ru/map-widget/v1/?ll=30.372500%2C60.008500&amp;z=16&amp;l=map&amp;lang=ru_RU"
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="map-links">
+          <a href="https://yandex.ru/maps/?ll=30.372931%2C60.007374&z=17&pt=30.372931%2C60.007374,pm2rdm&text=%D0%A1%D0%9F%D0%B1%D0%9F%D0%A3%2C+%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F+29" target="_blank" rel="noopener" class="map-btn">Открыть в Яндекс.Картах →</a>
+          <a href="https://maps.google.com/?q=СПбПУ+Санкт-Петербург+Политехническая+29" target="_blank" rel="noopener" class="map-btn">Открыть в Google Maps →</a>
+        </div>
+      </div>
+
+      <div class="buildings-list">
+        <h3>Основные корпуса</h3>
+        <div class="building-item">
+          <div class="building-code">Гл.</div>
+          <div>
+            <strong>Главное здание (ГЗ)</strong>
+            <p>Деканаты, администрация, конференц-залы. Политехническая, 29</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">1УЛ</div>
+          <div>
+            <strong>1-й учебно-лабораторный корпус</strong>
+            <p>Физико-механический институт, лаборатории</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">2УЛ</div>
+          <div>
+            <strong>2-й учебно-лабораторный корпус</strong>
+            <p>Электронные и телекоммуникационные лаборатории</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">3УЛ</div>
+          <div>
+            <strong>3-й учебно-лабораторный корпус</strong>
+            <p>Компьютерные классы, ИКНиК, математические аудитории</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">Гидро</div>
+          <div>
+            <strong>Гидротехнический корпус</strong>
+            <p>Инженерно-строительный институт, гидравлические лаборатории</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">Мех.</div>
+          <div>
+            <strong>Механический корпус</strong>
+            <p>ИММиТ, станочные и механические лаборатории</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">Библ.</div>
+          <div>
+            <strong>Научная библиотека</strong>
+            <p>Читальные залы, абонемент, медиатека. Вход по студ. билету</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">СЦ</div>
+          <div>
+            <strong>Студенческий центр</strong>
+            <p>Студсовет, профком, клубы, столовая, медпункт</p>
+          </div>
+        </div>
+        <div class="building-item">
+          <div class="building-code">Спорт</div>
+          <div>
+            <strong>Спортивные объекты</strong>
+            <p>Крытый бассейн, спортзалы, стадион, хоккейная коробка</p>
+          </div>
+        </div>
+
+        <div class="transport-block">
+          <h4>Как добраться</h4>
+          <div class="transport-item">🚇 <strong>Метро</strong> — ст. «Политехническая» (<span style="color:#e03030;font-weight:700">красная ветка, линия 1</span>), 5 мин пешком</div>
+
+          <div class="transport-item transport-item--group">
+            🚌 <strong>Автобусы</strong>
+            <ul class="transport-routes">
+              <li><strong>№&nbsp;69</strong> — Проспект Культуры → Метро Политехническая</li>
+              <li><strong>№&nbsp;271</strong> — Метро Ладожская, Ладожский вокзал → Толубеевский проезд</li>
+              <li><strong>№&nbsp;275</strong> — Жени Егоровой → Метро Василеостровская</li>
+              <li><strong>№&nbsp;294</strong> — Метро Старая Деревня → Станция Ручьи</li>
+              <li><strong>№&nbsp;399</strong> — Метро Площадь Мужества → Бугры, Гаражный проезд</li>
+            </ul>
+          </div>
+
+          <div class="transport-item transport-item--group">
+            🚎 <strong>Троллейбусы</strong>
+            <ul class="transport-routes">
+              <li><strong>№&nbsp;4</strong> — Улица Есенина → Метро «Площадь Мужества»</li>
+              <li><strong>№&nbsp;21</strong> — Орлово-Денисовский пр. → Светлановский пр. <em>(посадки нет)</em></li>
+              <li><strong>№&nbsp;34</strong> — Военная академия связи <em>(по требованию)</em> → Метро «Петроградская»</li>
+              <li><strong>№&nbsp;50</strong> — Пр. Авиаконструкторов, угол Арцеуловской аллеи → Военная академия связи</li>
+              <li><strong>№&nbsp;51</strong> — Толубеевский проезд → Светлановский пр. <em>(посадки нет)</em></li>
+            </ul>
+          </div>
+
+          <div class="transport-item transport-item--group">
+            🚋 <strong>Трамваи</strong>
+            <ul class="transport-routes">
+              <li><strong>№&nbsp;55</strong> — Улица Шаврова (Политехнический колледж) → Придорожная аллея</li>
+              <li><strong>№&nbsp;40</strong> — До Тихорецкого проспекта</li>
+              <li><strong>№&nbsp;61</strong> — До Суздальского проспекта</li>
+              <li><strong>№&nbsp;51</strong> — До Суздальского проспекта (изменённая трасса)</li>
+            </ul>
+          </div>
+
+          <a href="https://yandex.ru/maps/2/saint-petersburg/transport/?ll=30.372500%2C60.008500&z=15" target="_blank" rel="noopener" class="transport-schedule-link">📍 Расписание транспорта на Яндекс.Картах →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section section-alt" id="faq" tabindex="-1">
+  <div class="container">
+    <div class="section-header">
+      <h2>Частые вопросы</h2>
+      <p>Ответы на то, о чём чаще всего спрашивают первокурсники</p>
+    </div>
+
+    <div class="faq-list">
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Где взять логин и пароль для входа в СДО и личный кабинет?</summary>
+        <div class="faq-a">
+          <p>Для входа нужна единая учётная запись СПбПУ. Посмотри <a href="https://open.spbstu.ru/eios/access/" target="_blank" rel="noopener">инструкцию по получению или восстановлению доступа</a>. По вопросам учётной записи можно написать на <a href="mailto:lksupport@spbstu.ru">lksupport@spbstu.ru</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Как найти расписание своей группы?</summary>
+        <div class="faq-a">
+          <p>Перейди на <a href="https://ruz.spbstu.ru" target="_blank" rel="noopener">ruz.spbstu.ru</a>, в строке поиска введи номер своей группы (например, «3530901/10201»). Расписание также отображается в личном кабинете на <a href="https://my.spbstu.ru" target="_blank" rel="noopener">my.spbstu.ru</a>. Номер группы можно найти в приказе о зачислении или уточнить у старосты.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Чем отличается lms.spbstu.ru от СДО моего института?</summary>
+        <div class="faq-a">
+          <p>Центральный сервер <strong>lms.spbstu.ru</strong> содержит общеуниверситетские курсы (физкультура, иностранный язык, проектная деятельность). Институтские Moodle-порталы (например, dl-hum.spbstu.ru для ГИ) содержат курсы по профильным дисциплинам именно твоего института. Скорее всего, тебе понадобятся оба.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Как получить место в общежитии?</summary>
+        <div class="faq-a">
+          <p>Порядок заселения, сроки и список документов публикует <a href="https://campus.spbstu.ru/" target="_blank" rel="noopener">студенческий городок СПбПУ</a>. Там же есть информация о заселении в течение учебного года.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Когда и как назначают стипендию?</summary>
+        <div class="faq-a">
+          <p>Условия назначения, размеры выплат и порядок подачи заявлений собраны в разделе СПбПУ <a href="https://www.spbstu.ru/students/social-security/" target="_blank" rel="noopener">«Стипендии и меры поддержки»</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Что такое «Основы проектной деятельности»?</summary>
+        <div class="faq-a">
+          <p>На курсе команды разрабатывают учебный проект. Проверь свой учебный план, чтобы узнать, в каком семестре его проходить. Материалы и задания доступны на <a href="https://opd.spbstu.ru" target="_blank" rel="noopener">портале ОПД</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Есть ли столовые и где поесть на кампусе?</summary>
+        <div class="faq-a">
+          <p>Политех публикует <a href="https://www.spbstu.ru/upload/administration-catalogue/rejim_raboti_tochek_pitaniya_na_territorii_spbpu.pdf" target="_blank" rel="noopener">адреса и часы работы точек питания (PDF)</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Где найти расписание сессии и экзаменов?</summary>
+        <div class="faq-a">
+          <p>Открой <a href="https://ruz.spbstu.ru" target="_blank" rel="noopener">расписание СПбПУ</a> и найди свою группу. Если экзамен ещё не отображается, уточни дату в учебном офисе своего института.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Что делать, если не могу войти в СДО?</summary>
+        <div class="faq-a">
+          <p>Сверь адрес портала в <a href="#lms">списке СДО</a>. Если проблема с паролем, напиши на <a href="mailto:lksupport@spbstu.ru">lksupport@spbstu.ru</a>. Если проблема с самим порталом, напиши на <a href="mailto:sdo@spbstu.ru">sdo@spbstu.ru</a>.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Где читать новости Политеха?</summary>
+        <div class="faq-a">
+          <p>Новости и анонсы публикуются <a href="https://www.spbstu.ru/" target="_blank" rel="noopener">на сайте СПбПУ</a>. Канал своего института можно уточнить у старосты или адаптера.</p>
+        </div>
+      </details>
+
+      <details class="faq-item" name="student-faq">
+        <summary class="faq-q">Как получить студенческий билет и попасть в корпус?</summary>
+        <div class="faq-a">
+          <p>Уточни порядок выдачи студенческого билета в учебном офисе своего института. Если билет ещё не выдали, спроси там же, как оформить временный доступ.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACTS ========== -->
+<section class="section" id="contacts" tabindex="-1">
+  <div class="container">
+    <div class="section-header">
+      <h2>Полезные контакты</h2>
+      <p>Куда обращаться по разным вопросам</p>
+    </div>
+
+    <div class="contacts-grid">
+      <div class="contact-card">
+        <div class="contact-icon" aria-hidden="true">🎓</div>
+        <h3>Учебный отдел</h3>
+        <p>Зачисление, переводы, академический отпуск, справки об обучении</p>
+        <div class="contact-details">
+          <a href="https://www.spbstu.ru/structure/institutes/" target="_blank" rel="noopener">Структура институтов →</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon" aria-hidden="true">💻</div>
+        <h3>ИТ-поддержка</h3>
+        <p>Проблемы с учётной записью, доступом в СДО и цифровые сервисы</p>
+        <div class="contact-details">
+          <a href="mailto:lksupport@spbstu.ru">Учётная запись · lksupport@spbstu.ru</a>
+          <a href="mailto:sdo@spbstu.ru">СДО · sdo@spbstu.ru</a>
+          <a href="https://it.spbstu.ru" target="_blank" rel="noopener">Цифровые сервисы СПбПУ →</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon" aria-hidden="true">🏠</div>
+        <h3>Студенческий городок</h3>
+        <p>Заселение в общежитие, документы, условия проживания</p>
+        <div class="contact-details">
+          <a href="https://campus.spbstu.ru/" target="_blank" rel="noopener">Сайт студенческого городка →</a>
+          <a href="https://www.spbstu.ru/students/social-security/hostel/" target="_blank" rel="noopener">Страница общежитий →</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon" aria-hidden="true">💰</div>
+        <h3>Стипендиальный отдел</h3>
+        <p>Назначение стипендии, социальная поддержка, льготы</p>
+        <div class="contact-details">
+          <a href="https://www.spbstu.ru/students/social-security/" target="_blank" rel="noopener">Стипендии и меры поддержки →</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon" aria-hidden="true">📅</div>
+        <h3>Расписание (РУЗ)</h3>
+        <p>Ошибки в расписании, изменения занятий</p>
+        <div class="contact-details">
+          <a href="mailto:ruz@spbstu.ru">ruz@spbstu.ru</a>
+          <a href="https://ruz.spbstu.ru" target="_blank" rel="noopener">ruz.spbstu.ru</a>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon" aria-hidden="true">👥</div>
+        <h3>Студенческий совет</h3>
+        <p>Студенческая жизнь, мероприятия, помощь первокурсникам</p>
+        <div class="contact-details">
+          <a href="https://vk.com/studg" target="_blank" rel="noopener">ВКонтакте →</a>
+          <a href="https://www.spbstu.ru/molodezh/studenchestvo-i-koordinatsiya/organy-studencheskogo-samoupravleniya/" target="_blank" rel="noopener">Студсамоуправление →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Баннер сайта Политеха -->
+    <div class="spbstu-banner">
+      <div class="spbstu-banner-text">
+        <h3>Официальный сайт СПбПУ</h3>
+        <p>Новости университета, приказы, нормативные документы, структура, расписание мероприятий</p>
+      </div>
+      <a href="https://www.spbstu.ru" target="_blank" rel="noopener" class="btn btn-primary btn-lg">spbstu.ru →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+            <rect width="40" height="40" rx="4" fill="#1e7a3c"/>
+            <text x="7" y="30" font-size="26" fill="white" font-family="serif" font-weight="bold">π</text>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name" style="font-size:0.9rem">ПОЛИТЕХ</span>
+          <span class="logo-sub" style="font-size:0.65rem">Студенческий навигатор</span>
+        </div>
+      </div>
+      <p class="footer-desc">Студенческий навигатор СПбПУ. Создан командой «Тепловики» в рамках курса «Основы проектной деятельности».</p>
+    </div>
+
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <a href="#quickstart">Быстрый старт</a>
+        <a href="#lms">СДО</a>
+        <a href="#campus">Корпуса и карта</a>
+        <a href="#faq">Частые вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div class="footer-col">
+        <h4>Ключевые сервисы</h4>
+        <a href="https://my.spbstu.ru" target="_blank" rel="noopener">Личный кабинет</a>
+        <a href="https://ruz.spbstu.ru" target="_blank" rel="noopener">Расписание (RUZ)</a>
+        <a href="https://lms.spbstu.ru" target="_blank" rel="noopener">Центральный СДО</a>
+        <a href="https://elib.spbstu.ru" target="_blank" rel="noopener">Электронная библиотека</a>
+        <a href="https://opd.spbstu.ru" target="_blank" rel="noopener">Проектная деятельность</a>
+        <a href="https://mooc.spbstu.ru" target="_blank" rel="noopener">Онлайн-курсы СПбПУ</a>
+        <a href="https://openedu.ru/" target="_blank" rel="noopener">Открытое образование (OpenEdu)</a>
+      </div>
+      <div class="footer-col">
+        <h4>Официальные сайты</h4>
+        <a href="https://www.spbstu.ru" target="_blank" rel="noopener">spbstu.ru</a>
+        <a href="https://open.spbstu.ru" target="_blank" rel="noopener">open.spbstu.ru</a>
+        <a href="https://it.spbstu.ru" target="_blank" rel="noopener">it.spbstu.ru</a>
+        <a href="https://www.spbstu.ru/students/" target="_blank" rel="noopener">Раздел «Студентам»</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <span>© 2026 Команда «Тепловики», СПбПУ Петра Великого. Учебный проект.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
